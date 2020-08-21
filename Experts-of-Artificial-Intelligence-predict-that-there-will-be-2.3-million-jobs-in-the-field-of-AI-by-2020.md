@@ -7,7 +7,7 @@
 <p>Experts of&nbsp;Artificial Intelligence predict that there will be&nbsp;2.3 million jobs in the field of AI by 2020. Moreover, it is also predicted that AI technology will destroy around&nbsp;1.7 million jobs worldwide, but still creating about half a million new jobs all over the world.</p>
 <p>Additionally, AI offers various feasible and unique career possibilities. AI is used in various fields ranging from entertainment to transportation, yet there is a dearth of skilled and qualified professionals.</p>
 <p>Hence, we can conclude that careers in AI technology can take a person to great heights in terms of growth, stability, and money.</p>
-<p>Join the Course: https://www.skillxs.com/course/115/artificial-intelligence-and-deep-learning</p>
+<p>Join the Course: <a href="https://www.skillxs.com/course/115/artificial-intelligence-and-deep-learning">https://www.skillxs.com/course/115/artificial-intelligence-and-deep-learning</a></p>
 <h2>Outcome</h2>
 <p><strong>After completion of this training, you will learn.</strong></p>
 <ul>
